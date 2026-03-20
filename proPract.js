@@ -1,3 +1,4 @@
+// Main variables 
 function fizzBuzz (n) {
     if (!Number.isInteger(n) || n < 1 || n >= 100) {
         console.error ('ERROR! DOES NOT WORK');
@@ -5,10 +6,14 @@ function fizzBuzz (n) {
     for (let i = 1; i <= n; i++) {
         const remainderBy3 = i % 3;
         const remainderBy5 = i % 5;
+
+
+        //Results for the options and different numbers
         if (remainderBy3 === 0 && remainderBy5 === 0)
     {
       console.log("FizzBuzz");
     }
+
     else if (remainderBy3 === 0)
     {
       console.log("Fizz");
@@ -17,6 +22,8 @@ function fizzBuzz (n) {
     {
       console.log("Buzz");
     }
+
+    // While others don't meet criteria
     else
     {
       console.log(i);
